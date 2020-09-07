@@ -1,2 +1,2 @@
 Welcome to the MobileSuit wiki!
-To view documents, goto https://ferdinandsukhoi.github.io/docs/en-US/MobileSuit/
+To view documentations, go to https://plastic-metal.github.io/MobileSuit/index.html
